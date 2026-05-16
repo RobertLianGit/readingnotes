@@ -1,0 +1,17 @@
+# New database
+
+filters:
+  and:
+    - note["base"] == link("New database.base")
+properties:
+  《文革前的邓小平—毛泽东的“副帅”》:
+    displayName: 《文革前的邓小平—毛泽东的“副帅”》
+  文件:
+    displayName: 文件
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - 《文革前的邓小平—毛泽东的“副帅”》
+      - 文件

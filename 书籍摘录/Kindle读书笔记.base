@@ -1,0 +1,22 @@
+# Kindle读书笔记
+
+filters:
+  and:
+    - note["base"] == link("Kindle读书笔记.base")
+properties:
+  file.name:
+    displayName: 名称
+  创建时间:
+    displayName: 创建时间
+  标签:
+    displayName: 标签
+  更新时间:
+    displayName: 更新时间
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - 创建时间
+      - 标签
+      - 更新时间

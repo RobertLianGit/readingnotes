@@ -1,0 +1,17 @@
+# New database
+
+filters:
+  and:
+    - note["base"] == link("New database.base")
+properties:
+  《独裁者的进化》:
+    displayName: 《独裁者的进化》
+  文件:
+    displayName: 文件
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - 《独裁者的进化》
+      - 文件

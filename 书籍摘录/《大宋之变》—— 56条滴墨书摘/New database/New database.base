@@ -1,0 +1,17 @@
+# New database
+
+filters:
+  and:
+    - note["base"] == link("New database.base")
+properties:
+  文件:
+    displayName: 文件
+  《大宋之变》:
+    displayName: 《大宋之变》
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - 文件
+      - 《大宋之变》
